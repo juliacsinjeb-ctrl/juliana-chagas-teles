@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juliacsinjeb-ctrl.github.io/juliana-chagas-teles/sitemap.xml
